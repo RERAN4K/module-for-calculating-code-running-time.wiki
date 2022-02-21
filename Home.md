@@ -5,6 +5,11 @@ Welcome to the module-for-calculating-code-running-time wiki!
 
 The codeworktime module will help you to calculate the code running time. Note: when importing, I recommend shortening the name of the module (codeworktime) to cwt so that the commands do not look large.
 
+### Changes:
+
+* Changed name of work**it**mebeg() function to wor**ti**mebeg()
+* Changed worktimeend() function behavior in **Russian** version: 5 мину**ты** and 5 секун**ды** Changed to 5 мину**т**  and 5 секун**д**
+
 So, in this module there are only 3 commands:
 * language('en', 'ru')
 * worktimebeg()
